@@ -1,18 +1,49 @@
+# Python environments and caches
 .venv/
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
-.DS_Store
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
 
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Frontend dependencies
+node_modules/
+
+# Local temp downloads and scratch outputs
+.tmp_onnx_download/
+*.log
+*.tmp
+
+# Project data and generated ML artifacts
 data/raw/
 data/processed/
 data/exports/
+models/
+runs/
 
-*.tif
+# Generated model and cache files
 *.pt
 *.pth
 *.pkl
 *.joblib
-
-.vscode/
-.idea/
+*.onnx
+*.ckpt
+*.safetensors
